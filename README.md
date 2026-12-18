@@ -4,51 +4,51 @@
 
 ## 公開URL
 
-- ランディング: https://yama-0t0k0.github.io/artifacts/
+- ランディング: https://lat-co-ltd.github.io/artifacts/
 
 | コンテンツ | URL | 保護 |
 |---|---|---|
-| ◈ CAREER ORBIT — LaT 3D Landing Page | https://yama-0t0k0.github.io/artifacts/lp/career-orbit/ | 🔒 |
-| ▶ 要件定義書 モーションスライド — 生涯キャリアSNS | https://yama-0t0k0.github.io/artifacts/infographic/requirements-motion-slides/ | 🔒 |
-| ▶ Claude Code チームの「検証」— 日本語モーションスライド | https://yama-0t0k0.github.io/artifacts/infographic/claude-code-verification-slides/ | 🔒 |
-| ◈ MODULE ATLAS — Modular Monolith 3D | https://yama-0t0k0.github.io/artifacts/infographic/modular-monolith/ | 🔒 |
-| ◈ Invitation Orbit — 招待制登録フロー 3D | https://yama-0t0k0.github.io/artifacts/infographic/registration-flow/ | 🔒 |
-| ◈ Career Universe — 開発基本情報 3D | https://yama-0t0k0.github.io/artifacts/infographic/dev-basicinfo/ | 🔒 |
-| ◈ Direct Mode — Three.js 3D Architecture Atlas | https://yama-0t0k0.github.io/artifacts/infographic/autonomous-costsave/ | 🔒 |
-| 📊 法人ユーザーアプリ 仕様インフォグラフィック | https://yama-0t0k0.github.io/artifacts/infographic/ | 🔒 |
-| 🔍 バックエンド実装調査 — JS/TS 監査 | https://yama-0t0k0.github.io/artifacts/reports/backend-dart-audit/ | 🔒 |
-| 🧩 個別アプリ共通化調査 — apps × shared 監査 | https://yama-0t0k0.github.io/artifacts/reports/apps-shared-audit/ | 🔒 |
-| ⚙️ GitHub Actions 失敗調査 — forAgent CI/CD 監査 | https://yama-0t0k0.github.io/artifacts/reports/github-actions-failure-audit/ | 🔒 |
-| 🎛️ Adminダッシュボード 機能ギャップ調査 | https://yama-0t0k0.github.io/artifacts/reports/admin-app-feature-gaps/ | 🔒 |
-| 💬 チャット機能 不具合調査 & 改善詳細設計 | https://yama-0t0k0.github.io/artifacts/reports/chat-bug-investigation/ | 🔒 |
-| ✅ チャット機能 改善結果 検証レポート | https://yama-0t0k0.github.io/artifacts/reports/chat-improvement-verification/ | 🔒 |
-| 🔁 チャット機能 改善結果 検証レポート（第2ラウンド） | https://yama-0t0k0.github.io/artifacts/reports/chat-improvement-verification-r2/ | 🔒 |
-| 🗂️ forAgent Issue 機能分類マップ — #718 以降 | https://yama-0t0k0.github.io/artifacts/reports/foragent-issue-classification-718/ | 🔒 |
-| 🗂️ forAgent Issue 機能分類マップ — #786 以降 | https://yama-0t0k0.github.io/artifacts/reports/foragent-issue-classification-786/ | 🔒 |
-| 🗂️ forAgent Issue 機能分類マップ — #830 以降 | https://yama-0t0k0.github.io/artifacts/reports/foragent-issue-classification-830/ | 🔒 |
-| 🗂️ forAgent Issue 機能分類マップ — #867 以降 | https://yama-0t0k0.github.io/artifacts/reports/foragent-issue-classification-867/ | 🔒 |
-| 🗂️ forAgent Issue 機能分類マップ — #884 以降 | https://yama-0t0k0.github.io/artifacts/reports/foragent-issue-classification-884/ | 🔒 |
-| 🗺️ forAgent アプリ全体構造マップ | https://yama-0t0k0.github.io/artifacts/docs/foragent-structure-map/ | 🔒 |
-| 🏚️ forAgent モノレポ構造監査 — 設計図 vs 実ディレクトリ | https://yama-0t0k0.github.io/artifacts/reports/foragent-monorepo-structure-audit/ | 🔒 |
-| 🔑 forAgent 改修引き渡し検査 — 構造監査13項目の追跡（2026-09-18） | https://yama-0t0k0.github.io/artifacts/reports/foragent-monorepo-structure-reaudit/ | 🔒 |
-| 🏠 forAgent 引き渡し完了検査 — 構造監査13項目の本流到達を確認（2026-09-18） | https://yama-0t0k0.github.io/artifacts/reports/foragent-monorepo-structure-handover/ | 🔒 |
-| 🔧 forAgent アフター点検 — 前回の宿題4点の完了と未合流の修正を確認（2026-09-23） | https://yama-0t0k0.github.io/artifacts/reports/foragent-monorepo-structure-aftercheck/ | 🔒 |
-| 📦 forAgent 検収点検 — 宿題4点の到達と本番への配達待ちを確認（2026-09-25） | https://yama-0t0k0.github.io/artifacts/reports/foragent-monorepo-structure-acceptance/ | 🔒 |
-| 🔁 forAgent 定期点検 — 宿題4点の本番到達と、フェーズ遷移の修正の配達待ちを確認（2026-09-29） | https://yama-0t0k0.github.io/artifacts/reports/foragent-monorepo-structure-periodic/ | 🔒 |
-| 🏗️ forAgent ランタイム・アーキテクチャ図 | https://yama-0t0k0.github.io/artifacts/docs/foragent-agent-architecture/ | 🔒 |
-| 📤 AdminApp ファイルアップロード → プロフ予測入力 詳細設計 | https://yama-0t0k0.github.io/artifacts/docs/admin-fileupload-profile-prediction/ | 🔒 |
-| 🎬 Agentic Artifact 構想 — フロントエンドからエージェントへ（3D動画） | https://yama-0t0k0.github.io/artifacts/docs/agentic-artifact-vision/ | 🔒 |
-| 📸 forAgent スクリーンショット撮影パネル | https://yama-0t0k0.github.io/artifacts/tools/screenshot-audit-launcher/ | 🔒 |
-| 🌕 forAgent 月次まとめ 2026-10（10/01〜10/31）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-10/ | 🔒 |
-| 🌕 forAgent 月次まとめ 2026-09（09/01〜09/30）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-09/ | 🔒 |
-| 🎞️ forAgent 月次まとめ 2026-11（11/01〜11/30）— 自動スライド | https://yama-0t0k0.github.io/artifacts/digests/2026-11/ | 🔒 |
-| 🎞️ forAgent 週次まとめ 2026-W50（12/07〜12/13）— 自動スライド・途中経過版 | https://yama-0t0k0.github.io/artifacts/digests/2026-W50/ | 🔒 |
-| 🎞️ forAgent 週次まとめ 2026-W49（11/30〜12/06）— 自動スライド | https://yama-0t0k0.github.io/artifacts/digests/2026-W49/ | 🔒 |
-| 🪐 forAgent 週次まとめ 2026-W48（11/23〜11/29）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W48/ | 🔒 |
-| 🪐 forAgent 週次まとめ 2026-W47（11/16〜11/22）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W47/ | 🔒 |
-| 🪐 forAgent 週次まとめ 2026-W46（11/09〜11/15）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W46/ | 🔒 |
+| ◈ CAREER ORBIT — LaT 3D Landing Page | https://lat-co-ltd.github.io/artifacts/lp/career-orbit/ | 🔒 |
+| ▶ 要件定義書 モーションスライド — 生涯キャリアSNS | https://lat-co-ltd.github.io/artifacts/infographic/requirements-motion-slides/ | 🔒 |
+| ▶ Claude Code チームの「検証」— 日本語モーションスライド | https://lat-co-ltd.github.io/artifacts/infographic/claude-code-verification-slides/ | 🔒 |
+| ◈ MODULE ATLAS — Modular Monolith 3D | https://lat-co-ltd.github.io/artifacts/infographic/modular-monolith/ | 🔒 |
+| ◈ Invitation Orbit — 招待制登録フロー 3D | https://lat-co-ltd.github.io/artifacts/infographic/registration-flow/ | 🔒 |
+| ◈ Career Universe — 開発基本情報 3D | https://lat-co-ltd.github.io/artifacts/infographic/dev-basicinfo/ | 🔒 |
+| ◈ Direct Mode — Three.js 3D Architecture Atlas | https://lat-co-ltd.github.io/artifacts/infographic/autonomous-costsave/ | 🔒 |
+| 📊 法人ユーザーアプリ 仕様インフォグラフィック | https://lat-co-ltd.github.io/artifacts/infographic/ | 🔒 |
+| 🔍 バックエンド実装調査 — JS/TS 監査 | https://lat-co-ltd.github.io/artifacts/reports/backend-dart-audit/ | 🔒 |
+| 🧩 個別アプリ共通化調査 — apps × shared 監査 | https://lat-co-ltd.github.io/artifacts/reports/apps-shared-audit/ | 🔒 |
+| ⚙️ GitHub Actions 失敗調査 — forAgent CI/CD 監査 | https://lat-co-ltd.github.io/artifacts/reports/github-actions-failure-audit/ | 🔒 |
+| 🎛️ Adminダッシュボード 機能ギャップ調査 | https://lat-co-ltd.github.io/artifacts/reports/admin-app-feature-gaps/ | 🔒 |
+| 💬 チャット機能 不具合調査 & 改善詳細設計 | https://lat-co-ltd.github.io/artifacts/reports/chat-bug-investigation/ | 🔒 |
+| ✅ チャット機能 改善結果 検証レポート | https://lat-co-ltd.github.io/artifacts/reports/chat-improvement-verification/ | 🔒 |
+| 🔁 チャット機能 改善結果 検証レポート（第2ラウンド） | https://lat-co-ltd.github.io/artifacts/reports/chat-improvement-verification-r2/ | 🔒 |
+| 🗂️ forAgent Issue 機能分類マップ — #718 以降 | https://lat-co-ltd.github.io/artifacts/reports/foragent-issue-classification-718/ | 🔒 |
+| 🗂️ forAgent Issue 機能分類マップ — #786 以降 | https://lat-co-ltd.github.io/artifacts/reports/foragent-issue-classification-786/ | 🔒 |
+| 🗂️ forAgent Issue 機能分類マップ — #830 以降 | https://lat-co-ltd.github.io/artifacts/reports/foragent-issue-classification-830/ | 🔒 |
+| 🗂️ forAgent Issue 機能分類マップ — #867 以降 | https://lat-co-ltd.github.io/artifacts/reports/foragent-issue-classification-867/ | 🔒 |
+| 🗂️ forAgent Issue 機能分類マップ — #884 以降 | https://lat-co-ltd.github.io/artifacts/reports/foragent-issue-classification-884/ | 🔒 |
+| 🗺️ forAgent アプリ全体構造マップ | https://lat-co-ltd.github.io/artifacts/docs/foragent-structure-map/ | 🔒 |
+| 🏚️ forAgent モノレポ構造監査 — 設計図 vs 実ディレクトリ | https://lat-co-ltd.github.io/artifacts/reports/foragent-monorepo-structure-audit/ | 🔒 |
+| 🔑 forAgent 改修引き渡し検査 — 構造監査13項目の追跡（2026-09-18） | https://lat-co-ltd.github.io/artifacts/reports/foragent-monorepo-structure-reaudit/ | 🔒 |
+| 🏠 forAgent 引き渡し完了検査 — 構造監査13項目の本流到達を確認（2026-09-18） | https://lat-co-ltd.github.io/artifacts/reports/foragent-monorepo-structure-handover/ | 🔒 |
+| 🔧 forAgent アフター点検 — 前回の宿題4点の完了と未合流の修正を確認（2026-09-23） | https://lat-co-ltd.github.io/artifacts/reports/foragent-monorepo-structure-aftercheck/ | 🔒 |
+| 📦 forAgent 検収点検 — 宿題4点の到達と本番への配達待ちを確認（2026-09-25） | https://lat-co-ltd.github.io/artifacts/reports/foragent-monorepo-structure-acceptance/ | 🔒 |
+| 🔁 forAgent 定期点検 — 宿題4点の本番到達と、フェーズ遷移の修正の配達待ちを確認（2026-09-29） | https://lat-co-ltd.github.io/artifacts/reports/foragent-monorepo-structure-periodic/ | 🔒 |
+| 🏗️ forAgent ランタイム・アーキテクチャ図 | https://lat-co-ltd.github.io/artifacts/docs/foragent-agent-architecture/ | 🔒 |
+| 📤 AdminApp ファイルアップロード → プロフ予測入力 詳細設計 | https://lat-co-ltd.github.io/artifacts/docs/admin-fileupload-profile-prediction/ | 🔒 |
+| 🎬 Agentic Artifact 構想 — フロントエンドからエージェントへ（3D動画） | https://lat-co-ltd.github.io/artifacts/docs/agentic-artifact-vision/ | 🔒 |
+| 📸 forAgent スクリーンショット撮影パネル | https://lat-co-ltd.github.io/artifacts/tools/screenshot-audit-launcher/ | 🔒 |
+| 🌕 forAgent 月次まとめ 2026-10（10/01〜10/31）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-10/ | 🔒 |
+| 🌕 forAgent 月次まとめ 2026-09（09/01〜09/30）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-09/ | 🔒 |
+| 🎞️ forAgent 月次まとめ 2026-11（11/01〜11/30）— 自動スライド | https://lat-co-ltd.github.io/artifacts/digests/2026-11/ | 🔒 |
+| 🎞️ forAgent 週次まとめ 2026-W50（12/07〜12/13）— 自動スライド・途中経過版 | https://lat-co-ltd.github.io/artifacts/digests/2026-W50/ | 🔒 |
+| 🎞️ forAgent 週次まとめ 2026-W49（11/30〜12/06）— 自動スライド | https://lat-co-ltd.github.io/artifacts/digests/2026-W49/ | 🔒 |
+| 🪐 forAgent 週次まとめ 2026-W48（11/23〜11/29）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-W48/ | 🔒 |
+| 🪐 forAgent 週次まとめ 2026-W47（11/16〜11/22）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-W47/ | 🔒 |
+| 🪐 forAgent 週次まとめ 2026-W46（11/09〜11/15）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-W46/ | 🔒 |
 <!-- CALENDAR_ROW:lat-ceo-meeting-calendar -->
-| 🗓️ 2026年12月 山川CEO(株式会社Lat) 打ち合わせ方法カレンダー | https://yama-0t0k0.github.io/artifacts/calendars/2026-12-lat-ceo-meeting-calendar/ | あり |
+| 🗓️ 2026年12月 山川CEO(株式会社Lat) 打ち合わせ方法カレンダー | https://lat-co-ltd.github.io/artifacts/calendars/2026-12-lat-ceo-meeting-calendar/ | あり |
 <!-- /CALENDAR_ROW:lat-ceo-meeting-calendar -->
 
 > ランディング（`index.html`）を除く全コンテンツページはパスワード保護（🔒）されています。
