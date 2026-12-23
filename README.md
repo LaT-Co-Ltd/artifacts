@@ -48,10 +48,10 @@
 | 🪐 forAgent 週次まとめ 2026-W47（11/16〜11/22）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-W47/ | 🔒 |
 | 🪐 forAgent 週次まとめ 2026-W46（11/09〜11/15）— 3D | https://lat-co-ltd.github.io/artifacts/digests/2026-W46/ | 🔒 |
 <!-- CALENDAR_ROW:lat-ceo-meeting-calendar -->
-| 🗓️ 2026年12月 山川CEO(株式会社Lat) 打ち合わせ方法カレンダー | https://lat-co-ltd.github.io/artifacts/calendars/2026-12-lat-ceo-meeting-calendar/ | あり |
+| 🗓️ 2026年12月 山川CEO(株式会社Lat) 打ち合わせ方法カレンダー | https://lat-co-ltd.github.io/artifacts/calendars/2026-12-lat-ceo-meeting-calendar/ | なし |
 <!-- /CALENDAR_ROW:lat-ceo-meeting-calendar -->
 
-> ランディング（`index.html`）を除く全コンテンツページはパスワード保護（🔒）されています。
+> ランディング（`index.html`）と、山川CEOの許可を得て公開している 2026-12〜2027-02 の打ち合わせカレンダーを除き、全コンテンツページはパスワード保護（🔒）されています。
 > ランディングはリンク集のみで、機密情報を含まないため平文で公開しています。
 
 ## 構成
@@ -143,7 +143,7 @@ artifacts/
 ├── calendars/                        個人スケジュール系カレンダー（レポート/ドキュメント/ツールとは別カテゴリ）
 <!-- CALENDAR_TREE:lat-ceo-meeting-calendar -->
 │   └── 2026-12-lat-ceo-meeting-calendar/
-│       └── index.html               2026年12月 山川CEO(株式会社Lat) 打ち合わせ方法カレンダー（パスワード保護）
+│       └── index.html               2026年12月 山川CEO(株式会社Lat) 打ち合わせ方法カレンダー（パスワードなし）
 <!-- /CALENDAR_TREE:lat-ceo-meeting-calendar -->
 ├── scripts/
 │   ├── build_infographic_gate.js    平文HTMLを暗号化しゲートを生成するビルドスクリプト
